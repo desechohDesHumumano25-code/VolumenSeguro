@@ -1,1 +1,2 @@
 b9c4972d899d1d5ec3b8f1414e4f0be2ab98cfc2e923d2c2f81189d70e581b24  VolumenSeguro_Windows_x64.zip
+c63fdddfd4395b969c6f16c158c808de61e041c2fdf1f95e8dc458f609723190  VolumenSeguro_Windows_x64_Prueba.zip
