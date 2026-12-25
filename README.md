@@ -53,3 +53,9 @@ Extract the ZIP and close earlier copies. Run **Conectar APO.exe** once if Equal
 At low listening volume, drag to +1 dB, check that it changes the sound, then reset to 0 dB. The slider updates gain while you drag it; no Apply button is needed. Closing always exits and attempts to reset to 0 dB. A failed write may leave the previous boost active. To remove it, reset to 0 dB and remove just the identified block. The app checks only the configuration file, not the sound. The previous build with the same Equalizer APO connection was tested on Windows. This UI-only build has not been rerun on Windows.
 
 [Equalizer APO configuration reference](https://sourceforge.net/p/equalizerapo/wiki/Configuration%20reference/) · [WHO safe listening guidance](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening)
+
+## Licencia / License
+
+[PolyForm Noncommercial 1.0.0](LICENSE). Puedes usar, modificar y compartir VolumenSeguro sin fines comerciales, conservando la línea `Required Notice` que nombra a Sax.
+
+You may use, change and share VolumenSeguro for noncommercial purposes, keeping the `Required Notice` line that credits Sax.
